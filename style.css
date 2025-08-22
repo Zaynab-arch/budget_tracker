@@ -1,0 +1,149 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Summary box */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  background: #f2f2f2;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.summary div {
+  text-align: center;
+  flex: 1;
+}
+
+.summary span {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.summary strong {
+  font-size: 18px;
+}
+
+/* Form styling */
+form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input, select, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  background: #e53935;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #c62828;
+}
+
+.actions {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.actions button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Transaction list */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  border: 1px solid #eee;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.list li.income {
+  border-left: 5px solid #4caf50;
+}
+
+.list li.expense {
+  border-left: 5px solid #e53935;
+}
+
+.amount {
+  min-width: 100px;
+  text-align: right;
+}
+
+.del {
+  background: #e53935;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.del:hover {
+  background: #c62828;
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  color: #777;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 6px;
+}

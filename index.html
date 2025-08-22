@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>My Budget Tracker</h1>
+
+    <!-- Summary -->
+    <section class="summary">
+      <div><span>Income</span><strong id="income">₦0</strong></div>
+      <div><span>Expense</span><strong id="expense">₦0</strong></div>
+      <div><span>Balance</span><strong id="balance">₦0</strong></div>
+    </section>
+
+    <!-- Form -->
+    <form id="transaction-form" autocomplete="off">
+      <input id="desc" type="text" placeholder="Description (e.g., Transport)" required />
+      <input id="amount" type="number" step="0.01" placeholder="Amount" required />
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Actions -->
+    <div class="actions">
+      <button id="clear" type="button">Clear All</button>
+    </div>
+
+    <!-- List -->
+    <h2>Transactions</h2>
+    <ul id="transactions" class="list"></ul>
+  </div>
+
+  <!-- Put script last OR use defer -->
+  <script src="script.js" defer></script>
+</body>
+</html>
